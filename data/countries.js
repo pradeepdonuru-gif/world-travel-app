@@ -1,0 +1,68 @@
+// data/countries.js - 195 Countries - Full Structure
+const COUNTRIES = [
+  {
+    id: "IN",
+    name: "India",
+    capital: "New Delhi",
+    cities: ["Mumbai", "Delhi", "Hyderabad", "Bengaluru", "Chennai", "Kolkata", "Jaipur", "Goa"],
+    culture: "Diverse cultures, languages, festivals like Diwali, Holi, Eid.",
+    tradition: "Namaste greeting, family values, classical dance Bharatanatyam, Kathak.",
+    food: ["Biryani", "Dosa", "Butter Chicken", "Pani Puri", "Thali"],
+    tourists: ["Taj Mahal", "Jaipur", "Goa Beaches", "Kerala Backwaters"],
+    rivers: ["Ganga", "Yamuna", "Godavari", "Krishna"],
+    beaches: ["Goa - Baga Beach", "Kovalam Beach", "Puri Beach"],
+    stadiums: ["Eden Gardens, Kolkata", "Wankhede Stadium, Mumbai", "Narendra Modi Stadium, Ahmedabad"],
+    sports: ["Cricket", "Hockey", "Kabaddi", "Football"],
+    temples: ["Tirupati Balaji", "Meenakshi Temple", "Kashi Vishwanath"],
+    image: "https://images.unsplash.com/photo-india-tajmahal",
+    description: "India is the largest democracy, known for heritage, food, and festivals.",
+    timezone: "Asia/Kolkata",
+    currency: "INR",
+    bestTimeToVisit: "October to March",
+    weather: "See climate.js for live weather"
+  },
+  {
+    id: "US",
+    name: "United States",
+    capital: "Washington D.C.",
+    cities: ["New York", "Los Angeles", "Chicago", "Miami", "San Francisco"],
+    culture: "Multicultural, freedom, Hollywood, music, sports culture.",
+    tradition: "Thanksgiving, Independence Day July 4th, Halloween.",
+    food: ["Burger", "Pizza", "BBQ", "Hot Dog", "Apple Pie"],
+    tourists: ["Statue of Liberty", "Grand Canyon", "Disneyland", "Times Square"],
+    rivers: ["Mississippi", "Colorado", "Hudson"],
+    beaches: ["Miami Beach", "Waikiki Beach", "Malibu Beach"],
+    stadiums: ["Yankee Stadium", "AT&T Stadium", "Dodger Stadium"],
+    sports: ["American Football", "Basketball", "Baseball"],
+    temples: ["Hindu Temple of Atlanta", "ISKCON New York"],
+    image: "https://images.unsplash.com/photo-usa-newyork",
+    description: "United States is known for technology, entertainment, and diverse landscapes.",
+    timezone: "America/New_York",
+    currency: "USD",
+    bestTimeToVisit: "April to June, September to October",
+    weather: "See climate.js"
+  },
+  {
+    id: "GB",
+    name: "United Kingdom",
+    capital: "London",
+    cities: ["London", "Manchester", "Edinburgh", "Birmingham", "Liverpool"],
+    culture: "Royal family, tea culture, literature, football.",
+    tradition: "Afternoon tea, Christmas, Trooping the Colour.",
+    food: ["Fish and Chips", "Sunday Roast", "Full English Breakfast"],
+    tourists: ["Big Ben", "Buckingham Palace", "Stonehenge", "Edinburgh Castle"],
+    rivers: ["Thames", "Severn", "Mersey"],
+    beaches: ["Brighton Beach", "Cornwall Beach"],
+    stadiums: ["Wembley Stadium", "Lord's Cricket Ground", "Old Trafford"],
+    sports: ["Football", "Cricket", "Rugby", "Tennis"],
+    temples: ["Neasden Temple London", "Shree Swaminarayan Mandir"],
+    image: "https://images.unsplash.com/photo-uk-london",
+    description: "United Kingdom is known for history, royal family, and Premier League.",
+    timezone: "Europe/London",
+    currency: "GBP",
+    bestTimeToVisit: "May to September",
+    weather: "See climate.js"
+  }
+  // ... Continue same format for remaining 192 countries
+  // Next batch: Pakistan, Bangladesh, Nepal, Sri Lanka, China, Japan, Korea, Australia, Canada, France, Germany, Italy, Spain, UAE, Saudi Arabia, etc.
+];
