@@ -1,32 +1,39 @@
-// auth/login.js - Login - Secure
-import { getAuth, signInWithEmailAndPassword, signOut, onAuthStateChanged } from "https://www.gstatic.com/firebasejs/10.0.0/firebase-auth.js";
-
-const auth = getAuth();
+import { auth, db } from "./firebase.js";
+import { signInWithEmailAndPassword, createUserWithEmailAndPassword, onAuthStateChanged } from "https://www.gstatic.com/firebasejs/10.12.0/firebase-auth.js";
+import { doc, setDoc, serverTimestamp } from "https://www.gstatic.com/firebasejs/10.12.0/firebase-firestore.js";
 
 // LOGIN FUNCTION
-async function loginUser(email, password){
-  try{
-    const userCredential = await signInWithEmailAndPassword(auth, email, password);
-    alert("Login Successful - Welcome Back");
-    // When user joins next time, Firebase will remember him - Auto Login
+export async function login(email, password) {
+  try {
+    const cred = await signInWithEmailAndPassword(auth, email, password);
+    alert("Login Successful ✅ Welcome " + cred.user.email);
+    window.location.href = "/main";
     return true;
-  } catch(error){
-    alert("Login Failed: " + error.message);
+  } catch (e) {
+    alert("Login Failed: " + e.message);
     return false;
   }
 }
 
-// CHECK IF USER IS ALREADY LOGGED IN - AUTO LOGIN
-onAuthStateChanged(auth, (user)=>{
-  if(user){
-    console.log("User is already logged in: " + user.email);
-    document.getElementById('login').innerHTML = `<p>Welcome Back ${user.email}</p><button onclick="logoutUser()">Logout</button>`;
-  } else {
-    console.log("No user logged in - Show Login Page");
+// SIGNUP FUNCTION
+export async function signup(name, email, password) {
+  try {
+    const cred = await createUserWithEmailAndPassword(auth, email, password);
+    await setDoc(doc(db, "users", cred.user.uid), {
+      name, email,
+      createdAt: serverTimestamp()
+    });
+    alert("Signup Successful - Data Stored Securely ✅");
+    window.location.href = "/main";
+  } catch (e) {
+    alert(e.message);
+  }
+}
+
+// AUTO LOGIN CHECK
+onAuthStateChanged(auth, (user) => {
+  if (user && window.location.pathname.includes("auth")) {
+    console.log(user.email + " is already logged in");
+    // window.location.href = "/main"; // auto redirect if want
   }
 });
-
-async function logoutUser(){
-  await signOut(auth);
-  alert("Logged Out");
-}
