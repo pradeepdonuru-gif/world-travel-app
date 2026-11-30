@@ -9,7 +9,7 @@ const HOTELS = [
     ],
     bookingLink: "https://www.booking.com/",
     payment: ["UPI", "Google Pay", "Credit Card", "Forex Card"],
-    couponApi: "BOOKING_AFFILIATE_API_KEY"
+    couponApi: "7854081"
   },
   {
     country: "USA",
@@ -20,7 +20,7 @@ const HOTELS = [
     ],
     bookingLink: "https://www.booking.com/",
     payment: ["Apple Pay", "Google Pay", "Credit Card", "PayPal"],
-    couponApi: "BOOKING_AFFILIATE_API_KEY"
+    couponApi: "7854081"
   },
   {
     country: "UK",
@@ -31,7 +31,7 @@ const HOTELS = [
     ],
     bookingLink: "https://www.booking.com/",
     payment: ["Apple Pay", "Google Pay", "Credit Card"],
-    couponApi: "BOOKING_AFFILIATE_API_KEY"
+    couponApi: "7854081"
   },
   {
     country: "UAE",
@@ -42,7 +42,7 @@ const HOTELS = [
     ],
     bookingLink: "https://www.booking.com/",
     payment: ["Apple Pay", "Credit Card", "Forex Card"],
-    couponApi: "BOOKING_AFFILIATE_API_KEY"
+   couponApi: "7854081"
   }
   // Same format for remaining 191 countries
 ];
