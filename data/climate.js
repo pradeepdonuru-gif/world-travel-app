@@ -1,7 +1,7 @@
 // data/climate.js - Climate & Weather - Real Live Data
 const CLIMATE = {
   // REAL WEATHER API - Use OpenWeatherMap - Free
-  api: "OPENWEATHER_API_KEY - Get free key from openweathermap.org",
+  api: "04dffcfae80531d22366fb129eee1d54",
   apiExample: "https://api.openweathermap.org/data/2.5/weather?q=Hyderabad&appid=YOUR_KEY&units=metric",
 
   // FUNCTION - Get Live Weather - Call this in app.js
